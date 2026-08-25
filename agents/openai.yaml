@@ -1,0 +1,4 @@
+interface:
+  display_name: "达人合同审阅"
+  short_description: "审阅达人合同、逐条处理批注并提供修改或风险接受路径"
+  default_prompt: "Use $creator-agreement-review to review this creator agreement and give me contract-edit and informed-risk-acceptance options."
